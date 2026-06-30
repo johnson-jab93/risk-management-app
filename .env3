@@ -1,0 +1,8 @@
+# Database: local (tells CAP to look for local SQLite sqlite.db)
+CDS_REQUIRES_DB_KIND=sql
+
+# Authentication: Dummy
+CDS_REQUIRES_AUTH_KIND=dummy
+
+# OData Data Type: Live Data
+CDS_PROFILES=development,hybrid
